@@ -14,15 +14,15 @@ x install pakku
 
 ## Code insight
 
-Total: **7,578** lines of code across **45** files in the top 5 languages.
+Total: **9,543** lines of code across **50** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Nim | 7,301 | 495 | 1,191 | 39 |
+| Nim | 9,266 | 833 | 1,472 | 44 |
 | Makefile | 152 | 8 | 31 | 1 |
 | Sh | 113 | 18 | 25 | 2 |
-| Bitbake | 12 | 16 | 6 | 2 |
-| Markdown | 0 | 133 | 50 | 1 |
+| Bitbake | 12 | 17 | 6 | 2 |
+| Markdown | 0 | 138 | 50 | 1 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **7,578** lines of code across **45** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.18` (2026-11-23)
-- **Last commit**: 2026-11-23
+- **Last commit**: 2026-12-03
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 50 · **Forks**: 3 · **Open issues**: 33 · **Contributors**: 4
+- **Stars**: 52 · **Forks**: 3 · **Open issues**: 33 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 31 · **Open PRs**: 1 · **Closed issues**: 25 · **Open issues**: 8 · **Commits**: 235
+- **Releases**: 4 · **Merged PRs**: 32 · **Open PRs**: 1 · **Closed issues**: 26 · **Open issues**: 7 · **Commits**: 236
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 13 | 1 | 2 | 1 | 12 |
-| last60d | 2026-10-03 | 1 | 13 | 1 | 2 | 1 | 13 |
-| 90d | 2026-09-03 | 1 | 14 | 1 | 2 | 1 | 14 |
-| last180d | 2026-06-05 | 1 | 16 | 1 | 2 | 2 | 16 |
-| 360d | 2025-12-07 | 1 | 22 | 1 | 2 | 2 | 26 |
-| last720d | 2024-12-12 | 1 | 22 | 1 | 2 | 3 | 34 |
+| 30d | 2026-11-04 | 1 | 11 | 1 | 2 | 1 | 13 |
+| last60d | 2026-10-05 | 1 | 14 | 1 | 2 | 1 | 14 |
+| 90d | 2026-09-05 | 1 | 15 | 1 | 2 | 1 | 15 |
+| last180d | 2026-06-07 | 1 | 17 | 1 | 3 | 1 | 17 |
+| 360d | 2025-12-09 | 1 | 23 | 1 | 3 | 1 | 27 |
+| last720d | 2024-12-14 | 1 | 23 | 1 | 3 | 2 | 35 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for pakku lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:59:53Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:55:14Z._
