@@ -14,15 +14,15 @@ x install pakku
 
 ## Code insight
 
-Total: **9,543** lines of code across **50** files in the top 5 languages.
+Total: **9,581** lines of code across **51** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Nim | 9,266 | 833 | 1,472 | 44 |
+| Nim | 9,304 | 837 | 1,482 | 45 |
 | Makefile | 152 | 8 | 31 | 1 |
 | Sh | 113 | 18 | 25 | 2 |
 | Bitbake | 12 | 17 | 6 | 2 |
-| Markdown | 0 | 138 | 50 | 1 |
+| Markdown | 0 | 141 | 51 | 1 |
 
 ## Source
 
@@ -32,7 +32,7 @@ Total: **9,543** lines of code across **50** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.18` (2026-11-23)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-15
 - **Assets in release**: 1
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **9,543** lines of code across **50** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 32 · **Open PRs**: 1 · **Closed issues**: 26 · **Open issues**: 7 · **Commits**: 236
+- **Releases**: 4 · **Merged PRs**: 33 · **Open PRs**: 1 · **Closed issues**: 26 · **Open issues**: 7 · **Commits**: 239
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 9 | 1 | 2 | 1 | 5 |
-| last60d | 2026-10-15 | 1 | 14 | 1 | 2 | 1 | 14 |
-| 90d | 2026-09-15 | 1 | 15 | 1 | 2 | 1 | 14 |
-| last180d | 2026-06-17 | 1 | 17 | 1 | 3 | 1 | 17 |
-| 360d | 2025-12-19 | 1 | 23 | 1 | 3 | 1 | 27 |
-| last720d | 2024-12-24 | 1 | 23 | 1 | 3 | 2 | 35 |
+| 30d | 2026-11-15 | 1 | 10 | 1 | 2 | 1 | 8 |
+| last60d | 2026-10-16 | 1 | 15 | 1 | 2 | 1 | 17 |
+| 90d | 2026-09-16 | 1 | 16 | 1 | 2 | 1 | 17 |
+| last180d | 2026-06-18 | 1 | 18 | 1 | 3 | 1 | 20 |
+| 360d | 2025-12-20 | 1 | 24 | 1 | 3 | 1 | 30 |
+| last720d | 2024-12-25 | 1 | 24 | 1 | 3 | 2 | 38 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for pakku lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:31:53Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:19:06Z._
